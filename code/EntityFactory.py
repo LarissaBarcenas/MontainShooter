@@ -3,9 +3,9 @@
 import random
 
 from Const import WIN_WIDTH, WIN_HEIGHT
-from code.Background import Background
-from code.Enemy import Enemy
-from code.Player import Player
+from Background import Background
+from Enemy import Enemy
+from Player import Player
 
 class EntityFactory:
 

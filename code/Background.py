@@ -1,7 +1,7 @@
 #!/usr/bin/python
 # -*- coding: utf-8 -*-
 from Const import WIN_WIDTH, ENTITY_SPEED
-from code.Entity import Entity
+from Entity import Entity
 
 class Background(Entity):
     def __init__(self, name: str, position: tuple):
