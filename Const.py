@@ -114,8 +114,11 @@ MENU_OPTION = ('NEW GAME 1P',
                'NEW GAME 2P - CO-OP',
                'NEW GAME 2P - VERSUS',
                'SCORE',
-               'EXIT'
+               'EXIT',
+                'PLAYER 1: ARROWS - MOVE | R CTRL - SHOOT',
+                'PLAYER 2: WASD - MOVE | L CTRL - SHOOT',
                )
+
 
 
 # P
